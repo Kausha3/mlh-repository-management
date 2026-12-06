@@ -1,0 +1,5 @@
+# Core functionality
+/src/app.py @Kausha3
+/src/backend/database.py @Kausha3
+/src/backend/routers/auth.py @Kausha3
+/src/static/ @Kausha3
